@@ -74,3 +74,7 @@ Notes for contributing:
 
 The scripts are MIT licensed, see [LICENSE](LICENSE). The bundled Poppler tools are GPL; see
 [`poppler/README-poppler.txt`](poppler/README-poppler.txt) for their source.
+
+## Recovery
+
+If the original computer is lost, [RECOVERY.md](RECOVERY.md) lists what is not in Git and how to get it back.
