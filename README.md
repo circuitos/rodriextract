@@ -75,6 +75,19 @@ Notes for contributing:
 The scripts are MIT licensed, see [LICENSE](LICENSE). The bundled Poppler tools are GPL; see
 [`poppler/README-poppler.txt`](poppler/README-poppler.txt) for their source.
 
+## Tests and online preview
+
+Every push runs [`tests/Test-App.ps1`](tests/Test-App.ps1) on a Windows machine at GitHub. It opens the
+real window, extracts the sample PDF, and publishes the screenshots and results to
+<https://circuitos.github.io/rodriextract/>. Other branches appear under `/previews/`. If a check fails,
+the published page stays as it was and the screenshots are attached to the run.
+
+To run it on your own PC (no window appears):
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -STA -File tests\Test-App.ps1 -OutDir results
+```
+
 ## Recovery
 
 If the original computer is lost, [RECOVERY.md](RECOVERY.md) lists what is not in Git and how to get it back.

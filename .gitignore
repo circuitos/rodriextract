@@ -13,3 +13,7 @@ rodriextract-diagnostic.txt
 Thumbs.db
 desktop.ini
 .claude/
+
+# output of tests/Test-App.ps1 and the preview site
+/results/
+/_site/
