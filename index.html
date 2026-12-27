@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>rodriextract</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9edf2;color:#1b2430;font:16px/1.6 system-ui,sans-serif}
+main{max-width:76rem;margin:auto;padding:3rem 1.25rem 4rem}h1{font-size:2.2rem;line-height:1.15;margin:0 0 .5rem}
+h2{font-size:1.25rem;margin:2.5rem 0 .75rem}p,li{max-width:44rem}a{color:#0b5cad}
+.shots{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));margin:2rem 0}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:4px}figcaption{margin-top:.5rem;color:#4c5a6b}
+ul.checks{list-style:none;padding:0}ul.checks b{display:inline-block;width:4rem}.no b{color:#b3261e}.yes b{color:#1c6b3a}
+</style></head><body><main><h1>rodriextract</h1>
+<p>A Windows app that saves the pictures inside PDF files at their original quality. It needs no installation.</p>
+<p><a href="https://github.com/circuitos/rodriextract/releases">Download it</a> or <a href="https://github.com/circuitos/rodriextract">see the code</a>.</p>
+<div class="shots"><figure><img src="1-start.png" alt="When it opens: the rodriextract window"><figcaption>When it opens</figcaption></figure><figure><img src="2-chosen.png" alt="After choosing a PDF: the rodriextract window"><figcaption>After choosing a PDF</figcaption></figure><figure><img src="3-finished.png" alt="After extracting: the rodriextract window"><figcaption>After extracting</figcaption></figure></div>
+<h2>Checks on this version</h2>
+<ul class="checks"><li class="yes"><b>Pass</b>The window opens with the Extract button off</li><li class="yes"><b>Pass</b>A file that is not a PDF is refused</li><li class="yes"><b>Pass</b>Choosing a PDF turns the Extract button on</li><li class="yes"><b>Pass</b>The picture in the PDF is saved</li><li class="yes"><b>Pass</b>It keeps its full size (500 x 500)</li><li class="yes"><b>Pass</b>Open results folder is on</li><li class="yes"><b>Pass</b>A second run never overwrites the first</li><li class="yes"><b>Pass</b>Pictures under the minimum size are left out</li><li class="yes"><b>Pass</b>A damaged PDF is skipped and the rest still work</li><li class="yes"><b>Pass</b>The command-line version saves the picture too</li></ul>
+<p>The screenshots and checks come from a real run on Windows on 2026-12-27, for <code>main</code> at <code>44f0af7</code>.</p></main></body></html>
